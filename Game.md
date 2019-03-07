@@ -1,4 +1,4 @@
-The user can define the game to be modeled by subclassing the Game class. This involving defining the number of players and strategies used along with the pay-off matrix and equilibria.
+The user can define the game to be modeled by subclassing the Game class. This involves defining the number of players and strategies used, along with the pay-off matrix and equilibria.
 
 Example of a Hawk-Dove game:
 
@@ -36,7 +36,7 @@ class HawkDove(Game):
 ```
 General Procedure:
 1. Determine which game you wish to model and subclass the game class.
-2. Create the defaults values and parameters.
-3. Prepare the payoff matrices for each player they should be n-dimensional matrices which vary player 1's strategy at the first level, then player 2's strategy at the second level etc...
+2. Create defaults values and parameters.
+3. Prepare the payoff matrices for each of the n players. They should be n-dimensional matrices which vary player 1's strategy at the first level, then player 2's strategy at the second level etc...
 4. Call the super class method with the matrices, player distributions, and equilibria.
 5. Override the classification of equilibria class method, to determine when equilibria are achieved. The first index of the variable 'state' determines the player, and the second index determine their strategy.
