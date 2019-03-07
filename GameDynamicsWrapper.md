@@ -5,6 +5,35 @@ For example:
 ```Python
 s=GameDynamicsWrapper(HawkDove,Moran,dynamics_kwargs={'pop_size'=1000})
 ```
-This class provides two simulation methods,
+This class provides two class methods for simulation,
 1. ```simulate```: Simulate the game for a given number of generations.
 2. ```simulate_many```: Simulate the game for a given number of generations for multiple iterations.
+
+## simulate
+The simulate method is used to run a basic simulation.
+
+It has no required parameters and if none are specified, it will run the default number of generations in a simulation.
+
+Optional parameters:
+
+* ```num_gens```: The number of generations for the simulation.
+* ```pop_size```: Total population size.
+* ```start_state```: Initial frequency distribution of the population.
+* ```graph=dict(options)```: The graph options to be included, see 'Graph' page for more details.
+* ```return_labeled```: Whether or not the graph should be labeled.
+* ```class_end=False```: Whether you wish to classify only the last generation or every generation.
+
+## simulate_many
+
+It is used to run several simulations of a single game and classifies the resulting equilibria.
+This also doesn't require any parameters and can run on defaults if not specified.
+
+Optional parameters,
+* ```num_iterations```: Number of times to repeat the simulation
+* ```num_gens```: The number of generations in each simulation.
+* ```pop_size```: Total population size.
+* ```start_state```: Initial frequency distribution of the population.
+* ```graph=dict(options)```: The graph options to be included, see 'Graph' page for more details.
+* ```return_labeled```: Whether or not the graph should be labeled.
+* ```parallelize```: Whether or not to parallelize the simulations.
+* ```class_end=False```: Whether you wish to classify only the last generation or every generation.
