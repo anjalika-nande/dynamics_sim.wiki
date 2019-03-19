@@ -7,4 +7,5 @@ Optional key-word arguments along with their default values are:
 * stochastic = True : Whether the dynamics used are stochastic or deterministic.
 * uniDist = False : Whether the initial population distribution of the stochastic game should be drawn from a uniform distribution normally it is drawn from a monomial which places a higher probability upon non-skewed population proportions. 
 * fitness_func = None : A function that takes the pay-off and selection strength as an input and returns a value for the fitness.
-* selection_strength = 1 : The degree to which the pay-offs determine the next generation
+* selection_strengthI = 0.2 : The degree to which the pay-offs determine the next generation for individual level selection.
+* selection_strengthG = 0.2 : The degree to which the pay-offs determine the next generation for group level selection.
