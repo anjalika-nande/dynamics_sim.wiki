@@ -1,0 +1,2 @@
+- Write briefly how group selection is included
+- What are the parameters associated with it and how they can be modified
