@@ -16,7 +16,8 @@ class HawkDove(Game):
                          (0, v / 2.0))
 
         player_dist = (1/2, 1/2)
-        super(HawkDove, self).__init__(payoff_matrices=payoff_matrix, player_frequencies=player_dist,      equilibrium_tolerance=equilibrium_tolerance)
+        super(HawkDove, self).__init__(payoff_matrices=payoff_matrix, player_frequencies=player_dist,
+equilibrium_tolerance=equilibrium_tolerance)
 
     @classmethod
     def classify(cls, params, state, tolerance):
@@ -36,7 +37,7 @@ class HawkDove(Game):
 ```
 General Procedure:
 1. Determine which game you wish to model and subclass the game class.
-2. Create defaults values and parameters.
-3. Prepare the payoff matrices for each of the n players. They should be n-dimensional matrices which vary player 1's strategy at the first level, then player 2's strategy at the second level etc...
+2. Create default values and parameters.
+3. Prepare the payoff matrices for each of the n players. They should be n-dimensional matrices which vary player 1's strategy at the first level, then player 2's strategy at the second level etc.
 4. Call the super class method with the matrices, player distributions, and equilibria.
 5. Override the classification of equilibria class method, to determine when equilibria are achieved. The first index of the variable 'state' determines the player, and the second index determine their strategy.
