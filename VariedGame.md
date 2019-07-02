@@ -6,12 +6,12 @@ The ```VariedGame``` class is used when we wish to study the impact of a paramet
 The ```vary``` method can be used to vary any number of parameters associated with the game, the dynamics or any number of indirect inputs. Each of these parameters must be an iterable of dictionaries in the form:
 ```game_kwargs = [{INDEPENDENT},{DEPENDENT}, {INDIRECT}]```.
 * INDEPENDENT:
-  Each key must be the string of the param name, as seen in the constructor
+  Each key must be the string of the param name, as seen in the constructor.
   Each value is an iterable of 3 values (lower_bound, upper_bound, num_steps)
 
 * DEPENDENT:
   Each key must be the string of the param name, as seen in the constructor, cannot have any of the keys in the 
-  keys of the INDEPENDENT dict
+  keys of the INDEPENDENT dict. 
   Each value is a function that takes in kwargs for the namespace
 
 * INDIRECT:
@@ -25,4 +25,4 @@ wf_varied.vary(dynamics_kwargs={'rate':[0.05,0.5,6]},num_gens=500,num_iterations
 ```
 We first create a VariedGame object which is going to simulate the 'Cooperate Without Looking' game with WrightFisher dynamics in a population that has 5 groups. The next line simulates the process while varying the rate of group selection between each simulation.
 
-```vary_param``` and ```vary_2params``` are two helper methods that are provided if we wish to just vary one or two parameters associated with the game.
+```vary_param``` and ```vary_2params``` are two helper methods that are provided if we wish to just vary one or two parameters associated with the Game.
