@@ -36,8 +36,8 @@ equilibrium_tolerance=equilibrium_tolerance)
            return super(HawkDove, cls).classify(params, state, tolerance)
 ```
 General Procedure:
-1. Determine which game you wish to model and subclass the game class.
-2. Create default values and parameters.
+1. Determine which game you wish to model and subclass the game class. If the game being modeled is symmetric i.e. all players choose from the same strategy set then you can subclass the SymmetricNPlayerGame class instead for convenience. 
+2. Define default values and parameters.
 3. Prepare the payoff matrices for each of the n players. They should be n-dimensional matrices which vary player 1's strategy at the first level, then player 2's strategy at the second level etc.
 4. Call the super class method with the matrices, player distributions, and equilibria.
-5. Override the classification of equilibria class method, to determine when equilibria are achieved. The first index of the variable 'state' determines the player, and the second index determine their strategy.
+5. Override the classification of equilibria class method, to determine when equilibria are achieved. The first index of the variable 'state' corresponds to the player, and the second index their strategy.
