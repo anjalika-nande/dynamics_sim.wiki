@@ -1,4 +1,4 @@
-A helper class that wraps a dynamics class and a game class and provides helper methods for simulation.
+A helper class that combines a dynamics class and a game class and provides helper methods for simulation.
 The object associated with it can be created by specifying the game to be simulated along with the dynamics. Optional keyword arguments associated to the game and dynamics may be specified to over-ride the defaults.
 
 For example:
@@ -35,5 +35,5 @@ Optional parameters,
 * ```start_state```: Initial frequency distribution of the population.
 * ```graph=dict(options)```: The graph options to be included, see 'Graph' page for more details.
 * ```return_labeled```: Whether or not the graph should be labeled.
-* ```parallelize```: Whether or not to parallelize the simulations.
+* ```parallelize```: Whether or not to parallelize the simulation across all available cores.
 * ```class_end=False```: Whether you wish to classify only the last generation or every generation.
