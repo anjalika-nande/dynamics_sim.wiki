@@ -21,7 +21,7 @@ Optional parameters:
 * ```start_state```: Initial frequency distribution of the population.
 * ```graph=dict(options)```: The graph options to be included, see 'Graph' page for more details.
 * ```return_labeled```: Whether or not the graph should be labeled.
-* ```class_end=False```: Whether you wish to classify only the last generation or every generation.
+* ```class_end=False```: Whether you wish to classify only the last generation or every generation. 'False' classifies every generation.
 
 ## simulate_many
 
@@ -36,4 +36,4 @@ Optional parameters,
 * ```graph=dict(options)```: The graph options to be included, see 'Graph' page for more details.
 * ```return_labeled```: Whether or not the graph should be labeled.
 * ```parallelize```: Whether or not to parallelize the simulation across all available cores.
-* ```class_end=False```: Whether you wish to classify only the last generation or every generation.
+* ```class_end=True```: Whether you wish to classify only the last generation or every generation. 'True' classifies only the last generation.
