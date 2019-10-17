@@ -14,7 +14,7 @@ Optional key-word arguments along with their default values are:
 In evolutionary game theory, the Replicator equation is used as a **deterministic** game dynamics where strategies evolve proportional to their fitness in the absence of mutations.
 
 Key-word arguments specific to the Replicator Dynamics:
-* generation_skip = 1: Number of generations to include per time step????
+* generation_skip = 1: To be interpreted as the amount of time increment per generation. Larger value leads to faster dynamics.
 
 ## Moran
 The Moran model is a **stochastic** process that is used to model evolution in finite population sizes. At each time-step an individual is chosen proportional to their fitness (as given by the pay-offs) to reproduce and they replace a randomly chosen individual in order to keep the population size fixed. This process therefore leads to overlapping generations.
