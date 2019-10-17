@@ -7,5 +7,23 @@ Optional key-word arguments along with their default values are:
 * stochastic = True : Whether the dynamics used are stochastic or deterministic.
 * uniDist = False : Whether the initial population distribution of the stochastic game should be drawn from a uniform distribution normally it is drawn from a monomial which places a higher probability upon non-skewed population proportions. 
 * fitness_func = None : A function that takes the pay-off and selection strength as an input and returns a value for the fitness. If None, it defaults to an exponential function mapping pay-offs to fitness for stochastic dynamics and a linear function for deterministic dynamics.
-* selection_strengthI = 0.2 : The degree to which the pay-offs determine the next generation for individual level selection.
-* selection_strengthG = 0.2 : The degree to which the pay-offs determine the next generation for group level selection.
+* selection_strengthI = 0.8 : The degree to which the pay-offs determine the next generation for individual level selection.
+* selection_strengthG = 0.8 : The degree to which the pay-offs determine the next generation for group level selection.
+
+## Replicator Dynamics
+In evolutionary game theory, the Replicator equation is used as a **deterministic** game dynamics where strategies evolve proportional to their fitness in the absence of mutations.
+
+Key-word arguments specific to the Replicator Dynamics:
+* generation_skip = 1: Number of generations to include per time step????
+
+## Moran
+The Moran model is a **stochastic** process that is used to model evolution in finite population sizes. At each time-step an individual is chosen proportional to their fitness (as given by the pay-offs) to reproduce and they replace a randomly chosen individual in order to keep the population size fixed. This process therefore leads to overlapping generations.
+
+Key-word arguments specific to the Moran Dynamics:
+* mu = 0.0: Mutation rate per reproduction event.
+
+## Wright-Fisher
+The Wright-Fisher process is also a **stochastic** process that is used to model evolution in finite population sizes. At each generation, all individuals reproduce proportional to their fitness (as given by the pay-offs) and the next generation is obtained by randomly sampling from this pool of off-spring keeping the population size fixed. This process corresponds to non-overlapping generations. 
+
+Key-word arguments specific to the Wright-Fisher process:
+* mu = 0.0: Mutation rate per generation.
