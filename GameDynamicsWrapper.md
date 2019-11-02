@@ -18,7 +18,7 @@ Optional parameters:
 
 * ```num_gens```: The number of generations for the simulation.
 * ```pop_size```: Total population size.
-* ```start_state```: Initial frequency distribution of the population.
+* ```start_state```: Initial frequency distribution of the population. It is a multidimensional list of size m * n * l where m is the number of groups, n is the number of player types and l is the number of player strategies.
 * ```graph=dict(options)```: The graph options to be included, see 'Graph' page for more details.
 * ```return_labeled```: Whether or not the graph should be labeled.
 * ```class_end=False```: Whether you wish to classify only the last generation or every generation. 'False' classifies every generation.
@@ -32,7 +32,7 @@ Optional parameters,
 * ```num_iterations```: Number of times to repeat the simulation
 * ```num_gens```: The number of generations in each simulation.
 * ```pop_size```: Total population size.
-* ```start_state```: Initial frequency distribution of the population.
+* ```start_state```: Initial frequency distribution of the population. Same form as above.
 * ```graph=dict(options)```: The graph options to be included, see 'Graph' page for more details.
 * ```return_labeled```: Whether or not the graph should be labeled.
 * ```parallelize```: Whether or not to parallelize the simulation across all available cores.
