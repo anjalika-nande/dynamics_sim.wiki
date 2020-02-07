@@ -9,6 +9,6 @@ We include Group Selection for a population with a fixed number of groups m cons
 These parameters are arguments of the ```DynamicsSimulator``` class and can be specified when creating objects of the ```GameDynamicsWrapper``` and ```VariedGame``` class. For example,
 
 ```Python
-s = GameDynamicsWrapper(PD,WrightFisher,dynamics_kwargs={'number_groups':20,'rate':0.2})
+s = GameDynamicsWrapper(PrisonersDilemma,WrightFisher,dynamics_kwargs={'number_groups':20,'rate':0.2})
 s.simulate_many(num_iterations=100, num_gens=100, pop_size=100)
 ```
