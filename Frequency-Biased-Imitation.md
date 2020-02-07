@@ -1,6 +1,6 @@
 We have made it possible to add frequency biased imitation to any simulation in DyPy. See the White Paper for how this is incorporated into the code. The parameters of interest are,
 
-* ```bias_function``` : This is a user defined function of the frequencies of the strategies. Defaults to Nakahashi's function with a=2.
+* ```bias_function``` : This is a user defined function of the frequencies of the strategies. Defaults to Nakahashi's function with a=1.
 * ```bias_strength``` : This is the relative strength of individual versus conformist selection. 0<=bias_strength<=1 and default value is set to 0.0.
 * ```bias_scale```: The strength of conformist transmission. This can be thought of as the payoffs associated with a coordination game. bias_scale >= 0 and default value is set to 0.0.
 
