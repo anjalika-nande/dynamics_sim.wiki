@@ -23,7 +23,7 @@ The Moran model is a **stochastic** process that is used to model evolution in f
 At each time-step either individual or group-level selection occurs. One individual is chosen proportional to their fitness from the entire population to reproduce at each time-step for individual-level dynamics. Whereas, for group-level dynamics a group is chosen to reproduce proportional to it's average fitness. Both the population size (total and in each group) and the number of groups is kept fixed.
 
 Key-word arguments specific to the Moran Dynamics:
-* mu = 0.0: Mutation rate per reproduction event.
+* mu = 0.0 (Default): Mutation rate per reproduction event. User can input either a global mutation rate in the form of a float or can specify a mutation matrix which is a list of n lists where n is the number of player types. Each list has the length equal to the number of strategies of that player. i.e. we give the possibility that each strategy can have its own mutation rate.
 
 ## Wright-Fisher
 The Wright-Fisher process is also a **stochastic** process that is used to model evolution in finite population sizes. At each generation, all individuals reproduce proportional to their fitness (as given by the pay-offs) and the next generation is obtained by randomly sampling from this pool of off-spring keeping the population size fixed. This process corresponds to non-overlapping generations.
@@ -32,4 +32,4 @@ The Wright-Fisher process is also a **stochastic** process that is used to model
 At each time-step either individual or group-level selection occurs. During individual (group) level selection, all individuals (groups) in the population reproduce proportional to their fitness keeping the population size in each group as well as the number of groups fixed.
 
 Key-word arguments specific to the Wright-Fisher process:
-* mu = 0.0: Mutation rate per generation.
+* mu = 0.0 (Default): Mutation rate per generation. Same as for the Moran.
