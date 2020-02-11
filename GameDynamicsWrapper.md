@@ -37,3 +37,14 @@ Optional parameters,
 * ```return_labeled```: Whether or not the graph should be labeled.
 * ```parallelize```: Whether or not to parallelize the simulation across all available cores.
 * ```class_end=True```: Whether you wish to classify only the last generation or every generation. 'True' classifies only the last generation.
+
+## fixation_probability
+
+Calculate the fixation probability of a strategy in a single player game (will be extended to multiplayer soon).
+Required parameters,
+* ``` strategy_indx```: Index of the strategy whose fixation probability is to be computed.
+
+Optional parameters,
+* ```num_iterations```: Number of times to repeat the simulation
+* ```num_gens```: The number of generations in each simulation.
+* ```pop_size```: Total population size.
