@@ -48,3 +48,4 @@ Optional parameters,
 * ```num_iterations```: Number of times to repeat the simulation
 * ```num_gens```: The number of generations in each simulation.
 * ```pop_size```: Total population size.
+* ```parallelize```: Whether or not to parallelize the simulation across all available cores.
