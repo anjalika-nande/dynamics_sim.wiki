@@ -40,7 +40,7 @@ Optional parameters,
 
 ## fixation_probability
 
-Calculate the fixation probability of a strategy in a single player game (will be extended to multiplayer soon).
+Calculate the fixation probability of a pure strategy in a single player game (will be extended to multiplayer soon).
 Required parameters,
 * ``` strategy_indx```: Index of the strategy whose fixation probability is to be computed.
 
