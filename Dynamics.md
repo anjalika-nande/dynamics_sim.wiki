@@ -32,4 +32,4 @@ The Wright-Fisher process is also a **stochastic** process that is used to model
 At each time-step either individual or group-level selection occurs. During individual (group) level selection, all individuals (groups) in the population reproduce proportional to their fitness keeping the population size in each group as well as the number of groups fixed.
 
 Key-word arguments specific to the Wright-Fisher process:
-* mu = 0.0 (Default): Mutation rate per generation. Same as for the Moran.
+* mu = 0.0 (Default): Mutation rate per generation. User can input either a global mutation rate in the form of a float or can specify a mutation matrix which is a list of n lists where n is the number of player types. Each list has the length equal to the number of strategies of that player. i.e. we give the possibility that each strategy can have its own mutation rate.
