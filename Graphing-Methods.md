@@ -24,4 +24,4 @@ Note: the plots can be saved in any file format that is compatible with matplotl
 Classes in the module 'results.py' prepare the results of the simulation in a way that is suitable for plotting.
 
 ## ```histogram```
-This is a plotting option for ```simulate_many```. If ```True``` plots the histogram of population sizes over the number of iterations for each strategy of each player. Both ```graph``` and ```histogram``` can't be ```True``` at the same time, it raises an assertion error. It shares default graphing options with ```graph```.
+This is a plotting option for ```simulate_many```. If ```True``` plots the histogram of population sizes over the number of iterations for each strategy of each player. Both ```graph``` and ```histogram``` can't be ```True``` at the same time, it raises an assertion error. It shares default graphing options with ```graph```. Over large enough iterations it converges to the stationary distribution of the population.
