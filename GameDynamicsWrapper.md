@@ -34,6 +34,7 @@ Optional parameters,
 * ```pop_size```: Total population size.
 * ```start_state```: Initial frequency distribution of the population. Same form as above.
 * ```graph=dict(options)```: The graph options to be included, see 'Graph' page for more details.
+* ```histogram```: If True, plots the histogram of final population sizes over the iterations for each strategy of each player. Both graph and histogram can't be plotted at the same time. 
 * ```return_labeled```: Whether or not the graph should be labeled.
 * ```parallelize```: Whether or not to parallelize the simulation across all available cores.
 * ```class_end=True```: Whether you wish to classify only the last generation or every generation. 'True' classifies only the last generation.
