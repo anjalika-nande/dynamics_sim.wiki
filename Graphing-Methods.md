@@ -1,5 +1,5 @@
 DyPy provides different graphing options including contour and 3D wire plots. Some are predetermined depending upon the type of simulation. 
-
+## ```graph```
 While running any simulation, ``` graph ``` is an optional keyword that takes the form of a dictionary.
 
 Key values, with examples :
@@ -22,3 +22,6 @@ Graph attributes like the color scheme, font sizes etc can be changed in the mod
 Note: the plots can be saved in any file format that is compatible with matplotlib i.e. .png (default), .jpg, .eps, .pdf etc.
 
 Classes in the module 'results.py' prepare the results of the simulation in a way that is suitable for plotting.
+
+## ```histogram```
+This is a plotting option for ```simulate_many```. If ```True``` plots the histogram of population sizes over the number of iterations for each strategy of each player. Both ```graph``` and ```histogram``` can't be ```True``` at the same time, it raises an assertion error. It shares default graphing options with ```graph```.
