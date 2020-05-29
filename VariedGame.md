@@ -23,6 +23,6 @@ For example:
 wf_varied = VariedGame(CWOL,WrightFisher,dynamics_kwargs={'number_groups':5})
 wf_varied.vary(dynamics_kwargs={'rate':[0.05,0.5,6]},num_gens=500,num_iterations=100,parallelize=True,graph=dict(area=True,options=['smallfont']))
 ```
-We first create a VariedGame object which is going to simulate the 'Cooperate Without Looking' game with WrightFisher dynamics in a population that has 5 groups. The next line simulates the process while varying the rate of group selection between each simulation.
+We first create a ```VariedGame``` object which is going to simulate the 'Cooperate Without Looking' game with Wright-Fisher dynamics in a population that has 5 groups. The next line simulates the process while varying the rate of group selection between each simulation.
 
-```vary_param``` and ```vary_2params``` are two helper methods that are provided if we wish to just vary one or two parameters associated with the Game.
+```vary_param``` and ```vary_2params``` are two helper methods that are provided if we wish to just vary one or two parameters associated with the ```Game```.
