@@ -1,4 +1,4 @@
-Currently DyPy consists of three types of dynamics : WrightFisher (stochastic), Moran (stochastic) and Replicator (deterministic)
+Currently DyPy consists of three types of dynamics : WrightFisher (stochastic), Moran (stochastic) and Replicator (deterministic). Users can also defined their own.
 
 Optional key-word arguments along with their default values are:
 * number_groups = 1 : Number of groups in the population. > 1 implies there is also group selection in addition to individual selection.
