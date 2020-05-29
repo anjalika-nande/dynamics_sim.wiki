@@ -41,7 +41,7 @@ Optional parameters,
 
 ## frac_invasions
 
-Calculates the fraction of runs where a given strategy dominates by the end of the simulation as defined by the equilibrium_tolerance in a symmetric game. It runs the simulate method num_iterations times, where the start state consists of one player from the strategy of interest in the population of other player strategies. This approximates the fixation probability for large enough iterations and number of generations when the equilibrium_tolerance is 0.
+Calculates the fraction of runs where a given strategy dominates by the end of the simulation as defined by the ```equilibrium_tolerance``` in a symmetric game. It runs the simulate method ```num_iterations``` times, where the start state consists of one player from the strategy of interest in the population of other player strategies. This approximates the fixation probability for large enough iterations and number of generations when the ```equilibrium_tolerance``` is 0.
 
 Required parameters,
 * ``` strategy_indx```: Index of the strategy whose fixation probability is to be computed.
