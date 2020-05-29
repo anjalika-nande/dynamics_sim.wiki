@@ -1,4 +1,4 @@
-We have made it possible to add frequency biased imitation to any simulation in DyPy. See the White Paper for how this is incorporated into the code. The parameters of interest are,
+We have made it possible to add frequency biased imitation to any simulation in DyPy. See the white paper (link on the homepage of the wiki) for how this is incorporated into the code. The parameters of interest are,
 
 * ```bias_function``` : This is a user defined function of the frequencies of the strategies. Defaults to Nakahashi's function with a=1.
 * ```bias_strength``` : This is the relative strength of individual versus conformist selection. 0<=bias_strength<=1 and default value is set to 0.0.
@@ -6,7 +6,7 @@ We have made it possible to add frequency biased imitation to any simulation in 
 
 ```bias_function``` has to be defined by the user in the ```get_expected_payoff``` method of the ```PayoffMatrix``` class in the payoff_matrix module. It is a function that determines the extent to which the frequency of a strategy influences the conformist bias.
 
- ```bias_strength``` and ```bias_scale``` are ```Game``` arguments that can be specified while defining the game. For example if we were defining a Prisoner's Dilemma game,
+ ```bias_strength``` and ```bias_scale``` are ```Game``` arguments that can be specified while defining the game. For example if we were defining a Prisoners' Dilemma game,
 
 ``` Python
 class PrisonersDilemma(SymmetricNPlayerGame):
