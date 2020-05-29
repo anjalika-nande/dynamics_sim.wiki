@@ -1,4 +1,4 @@
-We include Group Selection for a population with a fixed number of groups m consisting of n individuals each. See White Paper for the exact implementation. Currently both the WrightFisher and Moran dynamics can be used for processes with group selection. The parameters of interest are,
+We include Group Selection for a population with a fixed number of groups m consisting of n individuals each. See the white paper (link on the wiki homepage) for the exact implementation. Currently both the WrightFisher and Moran dynamics can be used for processes with group selection. The parameters of interest are,
 
 * ``` rate ``` : This is the probability that a group-level event occurs at each time-step.
 * ``` number_groups```: Number of groups in the simulation.
