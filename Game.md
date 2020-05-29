@@ -1,4 +1,4 @@
-The user can define the game to be modeled by subclassing the Game class. This involves defining the number of players and strategies used, along with the pay-off matrix and equilibria.
+The user can define the game to be modeled by subclassing the ```Game``` class. This involves defining the number of players and strategies used, along with the pay-off matrix and equilibria.
 
 Example of a Hawk-Dove game:
 
@@ -42,7 +42,7 @@ General Procedure:
 4. Call the super class method with the matrices, player distributions, and equilibria.
 5. Override class method 'classify' in order to define when particular equilibria of interest are achieved. The first index of the variable 'state' corresponds to the player, and the second index their strategy.
 
-## SymmetricNPlayerGame ##
+## ```SymmetricNPlayerGame``` ##
 
 A convenience class that provides the logic for an N player game where each player chooses from the same strategy set. The Hawk-Dove game defined above is a symmetric 2 player game and can be created using this class instead. For example,
 
