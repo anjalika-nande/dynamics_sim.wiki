@@ -1,4 +1,4 @@
-DyPy provides different graphing options including contour and 3D wire plots. Some are predetermined depending upon the type of simulation. 
+DyPy provides different graphing options including contour and 3D wire plots. Some are pre-determined depending upon the type of simulation. See the ExampleSimulations Jupyter notebook or the white paper for examples.
 ## ```graph```
 While running any simulation, ``` graph ``` is an optional keyword that takes the form of a dictionary.
 
