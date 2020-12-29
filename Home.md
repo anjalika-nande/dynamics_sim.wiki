@@ -4,4 +4,4 @@ DyPy is a package for simulating the evolutionary dynamics of matrix-form games.
 
 We suggest starting with the 'Game' tab followed by 'Dynamics', 'GameDynamicsWrapper' and 'VariedGame', while simultaneously going through the 'ExampleSimulations.ipynb' notebook. This will give a basic idea about the main elements needed to run the simulations.
 
-The documentation of the original package can be found [here](http://ecbtln.github.io/docs/evgtsim/).
+The documentation of the original package along with the API can be found [here](http://ecbtln.github.io/docs/evgtsim/).
